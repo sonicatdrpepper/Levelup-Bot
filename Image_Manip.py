@@ -74,7 +74,7 @@ def DrawText(FP,Offset,Text,size,R,G,B,Font):
     CustomFont=ImageFont.truetype(Font, size)
     Drawer.text(Offset,Text,font=CustomFont,fill=(R,G,B))
     img.save(FP)
-
+#Same as DrawText except it allows writing multiple seperate texts without having to write the file to disk each time, large speedup
 def QueueText(FP,R,G,B,Font,UserID,Offset=[(0,0)],Text=["Sample Text"],size=[1]):
     img=Image.open(FP)
     Drawer=ImageDraw.Draw(img)
